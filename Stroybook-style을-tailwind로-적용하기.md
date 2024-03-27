@@ -1,0 +1,1 @@
+## Stroybook style을 tailwind로 적용
